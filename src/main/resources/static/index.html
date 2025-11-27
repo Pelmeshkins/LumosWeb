@@ -1,0 +1,60 @@
+<!--<!DOCTYPE html>-->
+<!--<html lang="ru">-->
+<!--<head>-->
+<!--    <meta charset="UTF-8" />-->
+<!--    <title>Auth UI</title>-->
+<!--</head>-->
+<!--<body style="font-family: Arial; max-width: 400px; margin: 40px auto;">-->
+
+<!--<h2>Регистрация (Signup)</h2>-->
+<!--<input id="suUsername" placeholder="Username"><br><br>-->
+<!--<input id="suEmail" placeholder="Email"><br><br>-->
+<!--<input id="suPassword" placeholder="Password" type="password"><br><br>-->
+<!--<button onclick="signup()">Зарегистрироваться</button>-->
+
+<!--<p id="signupResult" style="color: green;"></p>-->
+
+<!--<hr>-->
+
+<!--<h2>Авторизация (Signin)</h2>-->
+<!--<input id="siUsername" placeholder="Username"><br><br>-->
+<!--<input id="siPassword" placeholder="Password" type="password"><br><br>-->
+<!--<button onclick="signin()">Войти</button>-->
+
+<!--<p id="signinResult" style="color: blue;"></p>-->
+
+<!--<script>-->
+<!--    async function signup() {-->
+<!--        const body = {-->
+<!--            username: document.getElementById("suUsername").value,-->
+<!--            email: document.getElementById("suEmail").value,-->
+<!--            password: document.getElementById("suPassword").value-->
+<!--        };-->
+
+<!--        const res = await fetch("http://localhost:8080/auth/signup", {-->
+<!--            method: "POST",-->
+<!--            headers: { "Content-Type": "application/json" },-->
+<!--            body: JSON.stringify(body)-->
+<!--        });-->
+
+<!--        document.getElementById("signupResult").innerText = await res.text();-->
+<!--    }-->
+
+<!--    async function signin() {-->
+<!--        const body = {-->
+<!--            username: document.getElementById("siUsername").value,-->
+<!--            password: document.getElementById("siPassword").value-->
+<!--        };-->
+
+<!--        const res = await fetch("http://localhost:8080/auth/signin", {-->
+<!--            method: "POST",-->
+<!--            headers: { "Content-Type": "application/json" },-->
+<!--            body: JSON.stringify(body)-->
+<!--        });-->
+
+<!--        document.getElementById("signinResult").innerText = await res.text();-->
+<!--    }-->
+<!--</script>-->
+
+<!--</body>-->
+<!--</html>-->
