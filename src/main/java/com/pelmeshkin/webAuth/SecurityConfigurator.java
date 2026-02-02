@@ -57,6 +57,8 @@ public class SecurityConfigurator {
                         .requestMatchers("/secured/user").fullyAuthenticated()
                         .requestMatchers(
                                 "/",
+                                "/rules",
+                                "/rules.html",
                                 "/index.html",
                                 "/static/**",
                                 "/css/**",
