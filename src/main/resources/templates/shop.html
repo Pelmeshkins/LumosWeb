@@ -1,0 +1,226 @@
+<html lang="ru" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumos | Магазин</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+
+
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #09090b; }
+        ::-webkit-scrollbar-thumb { background: #27272a; border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: #3f3f46; }
+
+        /* Subtle Glow Animation */
+        @keyframes pulse-glow {
+            0%, 100% { opacity: 0.4; transform: scale(1); }
+            50% { opacity: 0.7; transform: scale(1.05); }
+        }
+        .glow-orb { animation: pulse-glow 5s ease-in-out infinite; }
+
+        /* Grid Background Pattern */
+        .bg-grid {
+            background-size: 40px 40px;
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+            linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
+            -webkit-mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
+        }
+
+        .page-enter { animation: fade-in 0.3s ease-out forwards; }
+        @keyframes fade-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+
+</head>
+<body class="bg-zinc-950 text-zinc-400 antialiased selection:bg-indigo-500/30 selection:text-indigo-200 flex flex-col min-h-screen">
+
+<!-- Background Effects -->
+<div class="fixed inset-0 z-0 pointer-events-none overflow-hidden">
+    <div class="absolute inset-0 bg-grid z-0"></div>
+    <div class="absolute top-[-10%] left-[50%] -translate-x-1/2 w-[800px] h-[600px] bg-indigo-500/10 rounded-full blur-[120px] glow-orb"></div>
+    <div class="absolute bottom-0 right-0 w-[600px] h-[400px] bg-violet-900/10 rounded-full blur-[100px]"></div>
+    <div class="absolute top-[20%] left-[-10%] w-[400px] h-[400px] bg-blue-900/5 rounded-full blur-[100px]"></div>
+</div>
+
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 border-b border-white/5 bg-zinc-950/80 backdrop-blur-xl supports-[backdrop-filter]:bg-zinc-950/50">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+        <!-- Logo -->
+        <button onclick="switchPage('home')" class="text-xl tracking-tighter text-white font-medium flex items-center gap-2 group">
+                <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-indigo-500 to-violet-600 flex items-center justify-center text-white/90 shadow-[0_0_15px_rgba(99,102,241,0.3)] group-hover:shadow-[0_0_25px_rgba(99,102,241,0.5)] transition-all duration-300">
+                    L
+                </span>
+            <span class="opacity-90 group-hover:opacity-100 transition-opacity">LUMOS</span>
+        </button>
+
+        <!-- Desktop Links -->
+        <div class="hidden md:flex items-center gap-1 text-sm font-medium">
+            <a href="/" id="nav-home" class="nav-btn px-4 py-2 rounded-full text-white bg-white/5 hover:bg-white/10 transition-all duration-200 inline-block">Главная</a>
+            <a href="/shop" id="nav-shop" class="nav-btn px-4 py-2 rounded-full text-white bg-white/5 hover:bg-white/10 transition-all duration-200 inline-block">Магазин</a>
+            <a href="/rules" id="nav-rules" class="nav-btn px-4 py-2 rounded-full text-white bg-white/5 hover:bg-white/10 transition-all duration-200 inline-block">Правила</a>
+        </div>
+
+        <!-- CTA -->
+        <div class="flex items-center gap-4">
+            <a href="#" class="hidden sm:flex items-center gap-2 text-xs font-medium text-zinc-300 border border-white/10 bg-white/5 hover:bg-white/10 px-3 py-1.5 rounded-md transition-all hover:text-white">
+                <iconify-icon icon="solar:user-circle-linear" width="16"></iconify-icon>
+                Войти
+            </a>
+            <button class="md:hidden text-white">
+                <iconify-icon icon="solar:hamburger-menu-linear" width="24"></iconify-icon>
+            </button>
+        </div>
+    </div>
+</nav>
+
+
+<!-- PAGE: STORE -->
+<div id="page-store" class="page-content page-enter">
+    <div class="flex-grow pt-24 relative z-10">
+    <div class="max-w-6xl mx-auto px-6 py-12">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-medium text-white tracking-tight mb-4">Магазин привилегий</h2>
+            <p class="text-zinc-400 max-w-lg mx-auto">Поддержите проект и получите уникальные возможности. Весь донат идет на оплату оборудования и разработку.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+
+            <!-- Tier 1 -->
+            <div class="p-8 rounded-2xl border border-white/5 bg-zinc-900/30 hover:bg-zinc-900/50 transition-colors backdrop-blur-sm">
+                <div class="text-lg font-medium text-white mb-2">Новичок</div>
+                <div class="text-3xl font-medium text-white tracking-tight mb-6">150₽ <span class="text-sm text-zinc-500 font-normal">/ мес</span></div>
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-center gap-3 text-sm text-zinc-300">
+                        <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
+                        Префикс [I] в чате
+                    </li>
+                    <li class="flex items-center gap-3 text-sm text-zinc-300">
+                        <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
+                        Кит набор ресурсов
+                    </li>
+                    <li class="flex items-center gap-3 text-sm text-zinc-300">
+                        <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
+                        2 точки дома
+                    </li>
+                </ul>
+                <button class="w-full py-2.5 text-center text-sm font-medium text-white border border-white/10 rounded-lg hover:bg-white/5 transition-colors">Выбрать</button>
+            </div>
+
+            <!-- Tier 2 (Highlighted) -->
+            <div class="relative p-8 rounded-2xl border border-indigo-500/30 bg-zinc-900/80 shadow-[0_0_40px_-10px_rgba(79,70,229,0.15)] backdrop-blur-md">
+                <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-indigo-500 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Популярное</div>
+                <div class="text-lg font-medium text-indigo-300 mb-2">Магистр</div>
+                <div class="text-3xl font-medium text-white tracking-tight mb-6">450₽ <span class="text-sm text-zinc-500 font-normal">/ мес</span></div>
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-center gap-3 text-sm text-zinc-200">
+                        <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>
+                        Все возможности Новичка
+                    </li>
+                    <li class="flex items-center gap-3 text-sm text-zinc-200">
+                        <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>
+                        Полет (Fly) в своем регионе
+                    </li>
+                    <li class="flex items-center gap-3 text-sm text-zinc-200">
+                        <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>
+                        Сохранение инвентаря
+                    </li>
+                    <li class="flex items-center gap-3 text-sm text-zinc-200">
+                        <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>
+                        5 точек дома
+                    </li>
+                </ul>
+                <button class="w-full py-2.5 text-center text-sm font-medium text-zinc-900 bg-white rounded-lg hover:bg-zinc-200 transition-colors">Купить</button>
+            </div>
+
+            <!-- Tier 3 -->
+            <div class="p-8 rounded-2xl border border-white/5 bg-zinc-900/30 hover:bg-zinc-900/50 transition-colors backdrop-blur-sm">
+                <div class="text-lg font-medium text-white mb-2">Создатель</div>
+                <div class="text-3xl font-medium text-white tracking-tight mb-6">990₽ <span class="text-sm text-zinc-500 font-normal">/ мес</span></div>
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-center gap-3 text-sm text-zinc-300">
+                        <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
+                        Все возможности Магистра
+                    </li>
+                    <li class="flex items-center gap-3 text-sm text-zinc-300">
+                        <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
+                        Личный варп
+                    </li>
+                    <li class="flex items-center gap-3 text-sm text-zinc-300">
+                        <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
+                        Цветной ник и чат
+                    </li>
+                    <li class="flex items-center gap-3 text-sm text-zinc-300">
+                        <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
+                        Приоритетный вход
+                    </li>
+                </ul>
+                <button class="w-full py-2.5 text-center text-sm font-medium text-white border border-white/10 rounded-lg hover:bg-white/5 transition-colors">Выбрать</button>
+            </div>
+        </div>
+    </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="border-t border-white/5 bg-zinc-950 py-12 relative z-10 mt-auto">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+        <div class="flex items-center gap-2">
+            <div class="w-6 h-6 rounded bg-indigo-500 flex items-center justify-center text-xs text-white font-bold">L</div>
+            <span class="text-sm text-zinc-400">© 2026 Lumos Server.</span>
+        </div>
+
+        <div class="flex items-center gap-6">
+            <a href="#" class="text-zinc-500 hover:text-white transition-colors">
+                <iconify-icon icon="solar:bell-linear" width="20"></iconify-icon>
+            </a>
+            <a href="#" class="text-zinc-500 hover:text-white transition-colors">
+                <iconify-icon icon="solar:chat-round-line-linear" width="20"></iconify-icon>
+            </a>
+            <a href="#" class="text-zinc-500 hover:text-white transition-colors">
+                <iconify-icon icon="solar:letter-linear" width="20"></iconify-icon>
+            </a>
+        </div>
+    </div>
+</footer>
+
+<script>
+    function copyIp() {
+        const ip = "play.lumos.mc";
+        navigator.clipboard.writeText(ip).then(() => {
+            const toast = document.getElementById('toast');
+            toast.classList.remove('opacity-0');
+
+            const buttons = document.querySelectorAll('.ip-text');
+            const originalTexts = [];
+
+            buttons.forEach(btn => {
+                originalTexts.push(btn.innerText);
+                btn.innerText = "Скопировано!";
+            });
+
+            setTimeout(() => {
+                toast.classList.add('opacity-0');
+                buttons.forEach((btn, index) => {
+                    btn.innerText = "play.lumos.mc";
+                });
+            }, 2000);
+        });
+    }
+
+    // Initialize Home Nav State
+    document.addEventListener('DOMContentLoaded', () => {
+        const homeNav = document.getElementById('nav-home');
+        if(homeNav) {
+            homeNav.classList.remove('text-zinc-400');
+            homeNav.classList.add('bg-white/5', 'text-white');
+        }
+    });
+</script>
+
+</body></html>

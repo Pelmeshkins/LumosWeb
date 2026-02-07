@@ -54,17 +54,18 @@ public class SecurityConfigurator {
                 )
                 .authorizeHttpRequests(authorize -> authorize
                         .requestMatchers("/auth/**").permitAll()
-                        .requestMatchers("/secured/user").fullyAuthenticated()
                         .requestMatchers(
                                 "/",
                                 "/rules",
-                                "/rules.html",
+                                "/shop",
                                 "/index.html",
                                 "/static/**",
                                 "/css/**",
                                 "/js/**",
-                                "/images/**"
+                                "/images/**",
+                                "/error"
                         ).permitAll()
+                        .requestMatchers("/secured/user").fullyAuthenticated()
                 )
                 .addFilterBefore(tokenFilter, UsernamePasswordAuthenticationFilter.class);
         return http.build();

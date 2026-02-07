@@ -1,7 +1,7 @@
 <html lang="ru" class="scroll-smooth"><head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lumos</title>
+    <title>Lumos | Главная</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -60,9 +60,9 @@
 
         <!-- Desktop Links -->
         <div class="hidden md:flex items-center gap-1 text-sm font-medium">
-            <button onclick="switchPage('home')" id="nav-home" class="nav-btn px-4 py-2 rounded-full text-white bg-white/5 hover:bg-white/10 transition-all duration-200">Главная</button>
-            <button onclick="switchPage('store')" id="nav-store" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Магазин</button>
-            <button onclick="switchPage('rules')" id="nav-rules" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Правила</button>
+            <a href="/" id="nav-home" class="nav-btn px-4 py-2 rounded-full text-white bg-white/5 hover:bg-white/10 transition-all duration-200 inline-block">Главная</a>
+            <a href="/shop" id="nav-shop" class="nav-btn px-4 py-2 rounded-full text-white bg-white/5 hover:bg-white/10 transition-all duration-200 inline-block">Магазин</a>
+            <a href="/rules" id="nav-rules" class="nav-btn px-4 py-2 rounded-full text-white bg-white/5 hover:bg-white/10 transition-all duration-200 inline-block">Правила</a>
         </div>
 
         <!-- CTA -->
@@ -120,11 +120,12 @@
                 <!-- Stats -->
                 <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-8 border-t border-white/5 pt-8">
                     <div>
+<!--                        прикрутить мониторинг онлайна-->
                         <div class="text-2xl text-white font-medium tracking-tight">1,204</div>
                         <div class="text-xs text-zinc-500 uppercase tracking-widest mt-1">Онлайн</div>
                     </div>
                     <div>
-                        <div class="text-2xl text-white font-medium tracking-tight">19.5 TPS</div>
+                        <div class="text-2xl text-white font-medium tracking-tight">20 TPS</div>
                         <div class="text-xs text-zinc-500 uppercase tracking-widest mt-1">Стабильность</div>
                     </div>
                     <div>
@@ -132,7 +133,7 @@
                         <div class="text-xs text-zinc-500 uppercase tracking-widest mt-1">Модов</div>
                     </div>
                     <div>
-                        <div class="text-2xl text-white font-medium tracking-tight">24/7</div>
+                        <div class="text-2xl text-white font-medium tracking-tight">100%    </div>
                         <div class="text-xs text-zinc-500 uppercase tracking-widest mt-1">Аптайм</div>
                     </div>
                 </div>
@@ -146,7 +147,7 @@
                     <div class="w-12 h-12 rounded-lg bg-indigo-500/10 flex items-center justify-center text-indigo-400 mb-4 group-hover:text-indigo-300 group-hover:scale-110 transition-all duration-300">
                         <iconify-icon icon="solar:cpu-bolt-linear" width="24" stroke-width="1.5"></iconify-icon>
                     </div>
-                    <h3 class="text-lg text-white font-medium mb-2">Hi-Tech Инженерия</h3>
+                    <h3 class="text-lg text-white font-medium mb-2">Steampunk-техника</h3>
                     <p class="text-sm text-zinc-400 leading-relaxed">
                         Стройте сложные заводы с Mekanism и Create. Автоматизируйте добычу ресурсов и создавайте ядерные реакторы.
                     </p>
@@ -164,9 +165,9 @@
                     <div class="w-12 h-12 rounded-lg bg-emerald-500/10 flex items-center justify-center text-emerald-400 mb-4 group-hover:text-emerald-300 group-hover:scale-110 transition-all duration-300">
                         <iconify-icon icon="solar:shield-star-linear" width="24" stroke-width="1.5"></iconify-icon>
                     </div>
-                    <h3 class="text-lg text-white font-medium mb-2">Приват и Защита</h3>
+                    <h3 class="text-lg text-white font-medium mb-2">Защита и безопасность</h3>
                     <p class="text-sm text-zinc-400 leading-relaxed">
-                        Уникальная система приватов на основе блоков. Защитите свои постройки от гриферов без сложных команд.
+                        Самописная система защиты от читеров и взломщиков
                     </p>
                 </div>
             </div>
@@ -188,90 +189,90 @@
         </section>
     </div>
 
-    <!-- PAGE: STORE -->
-    <div id="page-store" class="page-content hidden page-enter">
-        <div class="max-w-6xl mx-auto px-6 py-12">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl font-medium text-white tracking-tight mb-4">Магазин привилегий</h2>
-                <p class="text-zinc-400 max-w-lg mx-auto">Поддержите проект и получите уникальные возможности. Весь донат идет на оплату оборудования и разработку.</p>
-            </div>
+<!--    &lt;!&ndash; PAGE: STORE &ndash;&gt;-->
+<!--    <div id="page-store" class="page-content hidden page-enter">-->
+<!--        <div class="max-w-6xl mx-auto px-6 py-12">-->
+<!--            <div class="text-center mb-16">-->
+<!--                <h2 class="text-4xl font-medium text-white tracking-tight mb-4">Магазин привилегий</h2>-->
+<!--                <p class="text-zinc-400 max-w-lg mx-auto">Поддержите проект и получите уникальные возможности. Весь донат идет на оплату оборудования и разработку.</p>-->
+<!--            </div>-->
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+<!--            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">-->
 
-                <!-- Tier 1 -->
-                <div class="p-8 rounded-2xl border border-white/5 bg-zinc-900/30 hover:bg-zinc-900/50 transition-colors backdrop-blur-sm">
-                    <div class="text-lg font-medium text-white mb-2">Новичок</div>
-                    <div class="text-3xl font-medium text-white tracking-tight mb-6">150₽ <span class="text-sm text-zinc-500 font-normal">/ мес</span></div>
-                    <ul class="space-y-4 mb-8">
-                        <li class="flex items-center gap-3 text-sm text-zinc-300">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
-                            Префикс [I] в чате
-                        </li>
-                        <li class="flex items-center gap-3 text-sm text-zinc-300">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
-                            Кит набор ресурсов
-                        </li>
-                        <li class="flex items-center gap-3 text-sm text-zinc-300">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
-                            2 точки дома
-                        </li>
-                    </ul>
-                    <button class="w-full py-2.5 text-center text-sm font-medium text-white border border-white/10 rounded-lg hover:bg-white/5 transition-colors">Выбрать</button>
-                </div>
+<!--                &lt;!&ndash; Tier 1 &ndash;&gt;-->
+<!--                <div class="p-8 rounded-2xl border border-white/5 bg-zinc-900/30 hover:bg-zinc-900/50 transition-colors backdrop-blur-sm">-->
+<!--                    <div class="text-lg font-medium text-white mb-2">Новичок</div>-->
+<!--                    <div class="text-3xl font-medium text-white tracking-tight mb-6">150₽ <span class="text-sm text-zinc-500 font-normal">/ мес</span></div>-->
+<!--                    <ul class="space-y-4 mb-8">-->
+<!--                        <li class="flex items-center gap-3 text-sm text-zinc-300">-->
+<!--                            <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>-->
+<!--                            Префикс [I] в чате-->
+<!--                        </li>-->
+<!--                        <li class="flex items-center gap-3 text-sm text-zinc-300">-->
+<!--                            <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>-->
+<!--                            Кит набор ресурсов-->
+<!--                        </li>-->
+<!--                        <li class="flex items-center gap-3 text-sm text-zinc-300">-->
+<!--                            <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>-->
+<!--                            2 точки дома-->
+<!--                        </li>-->
+<!--                    </ul>-->
+<!--                    <button class="w-full py-2.5 text-center text-sm font-medium text-white border border-white/10 rounded-lg hover:bg-white/5 transition-colors">Выбрать</button>-->
+<!--                </div>-->
 
-                <!-- Tier 2 (Highlighted) -->
-                <div class="relative p-8 rounded-2xl border border-indigo-500/30 bg-zinc-900/80 shadow-[0_0_40px_-10px_rgba(79,70,229,0.15)] backdrop-blur-md">
-                    <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-indigo-500 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Популярное</div>
-                    <div class="text-lg font-medium text-indigo-300 mb-2">Магистр</div>
-                    <div class="text-3xl font-medium text-white tracking-tight mb-6">450₽ <span class="text-sm text-zinc-500 font-normal">/ мес</span></div>
-                    <ul class="space-y-4 mb-8">
-                        <li class="flex items-center gap-3 text-sm text-zinc-200">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>
-                            Все возможности Новичка
-                        </li>
-                        <li class="flex items-center gap-3 text-sm text-zinc-200">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>
-                            Полет (Fly) в своем регионе
-                        </li>
-                        <li class="flex items-center gap-3 text-sm text-zinc-200">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>
-                            Сохранение инвентаря
-                        </li>
-                        <li class="flex items-center gap-3 text-sm text-zinc-200">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>
-                            5 точек дома
-                        </li>
-                    </ul>
-                    <button class="w-full py-2.5 text-center text-sm font-medium text-zinc-900 bg-white rounded-lg hover:bg-zinc-200 transition-colors">Купить</button>
-                </div>
+<!--                &lt;!&ndash; Tier 2 (Highlighted) &ndash;&gt;-->
+<!--                <div class="relative p-8 rounded-2xl border border-indigo-500/30 bg-zinc-900/80 shadow-[0_0_40px_-10px_rgba(79,70,229,0.15)] backdrop-blur-md">-->
+<!--                    <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-indigo-500 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Популярное</div>-->
+<!--                    <div class="text-lg font-medium text-indigo-300 mb-2">Магистр</div>-->
+<!--                    <div class="text-3xl font-medium text-white tracking-tight mb-6">450₽ <span class="text-sm text-zinc-500 font-normal">/ мес</span></div>-->
+<!--                    <ul class="space-y-4 mb-8">-->
+<!--                        <li class="flex items-center gap-3 text-sm text-zinc-200">-->
+<!--                            <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>-->
+<!--                            Все возможности Новичка-->
+<!--                        </li>-->
+<!--                        <li class="flex items-center gap-3 text-sm text-zinc-200">-->
+<!--                            <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>-->
+<!--                            Полет (Fly) в своем регионе-->
+<!--                        </li>-->
+<!--                        <li class="flex items-center gap-3 text-sm text-zinc-200">-->
+<!--                            <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>-->
+<!--                            Сохранение инвентаря-->
+<!--                        </li>-->
+<!--                        <li class="flex items-center gap-3 text-sm text-zinc-200">-->
+<!--                            <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>-->
+<!--                            5 точек дома-->
+<!--                        </li>-->
+<!--                    </ul>-->
+<!--                    <button class="w-full py-2.5 text-center text-sm font-medium text-zinc-900 bg-white rounded-lg hover:bg-zinc-200 transition-colors">Купить</button>-->
+<!--                </div>-->
 
-                <!-- Tier 3 -->
-                <div class="p-8 rounded-2xl border border-white/5 bg-zinc-900/30 hover:bg-zinc-900/50 transition-colors backdrop-blur-sm">
-                    <div class="text-lg font-medium text-white mb-2">Создатель</div>
-                    <div class="text-3xl font-medium text-white tracking-tight mb-6">990₽ <span class="text-sm text-zinc-500 font-normal">/ мес</span></div>
-                    <ul class="space-y-4 mb-8">
-                        <li class="flex items-center gap-3 text-sm text-zinc-300">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
-                            Все возможности Магистра
-                        </li>
-                        <li class="flex items-center gap-3 text-sm text-zinc-300">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
-                            Личный варп
-                        </li>
-                        <li class="flex items-center gap-3 text-sm text-zinc-300">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
-                            Цветной ник и чат
-                        </li>
-                        <li class="flex items-center gap-3 text-sm text-zinc-300">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
-                            Приоритетный вход
-                        </li>
-                    </ul>
-                    <button class="w-full py-2.5 text-center text-sm font-medium text-white border border-white/10 rounded-lg hover:bg-white/5 transition-colors">Выбрать</button>
-                </div>
-            </div>
-        </div>
-    </div>
+<!--                &lt;!&ndash; Tier 3 &ndash;&gt;-->
+<!--                <div class="p-8 rounded-2xl border border-white/5 bg-zinc-900/30 hover:bg-zinc-900/50 transition-colors backdrop-blur-sm">-->
+<!--                    <div class="text-lg font-medium text-white mb-2">Создатель</div>-->
+<!--                    <div class="text-3xl font-medium text-white tracking-tight mb-6">990₽ <span class="text-sm text-zinc-500 font-normal">/ мес</span></div>-->
+<!--                    <ul class="space-y-4 mb-8">-->
+<!--                        <li class="flex items-center gap-3 text-sm text-zinc-300">-->
+<!--                            <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>-->
+<!--                            Все возможности Магистра-->
+<!--                        </li>-->
+<!--                        <li class="flex items-center gap-3 text-sm text-zinc-300">-->
+<!--                            <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>-->
+<!--                            Личный варп-->
+<!--                        </li>-->
+<!--                        <li class="flex items-center gap-3 text-sm text-zinc-300">-->
+<!--                            <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>-->
+<!--                            Цветной ник и чат-->
+<!--                        </li>-->
+<!--                        <li class="flex items-center gap-3 text-sm text-zinc-300">-->
+<!--                            <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>-->
+<!--                            Приоритетный вход-->
+<!--                        </li>-->
+<!--                    </ul>-->
+<!--                    <button class="w-full py-2.5 text-center text-sm font-medium text-white border border-white/10 rounded-lg hover:bg-white/5 transition-colors">Выбрать</button>-->
+<!--                </div>-->
+<!--            </div>-->
+<!--        </div>-->
+<!--    </div>-->
 
 <!--    &lt;!&ndash; PAGE: RULES &ndash;&gt;-->
 <!--    <div id="page-rules" class="page-content hidden page-enter">-->
@@ -360,7 +361,7 @@
     <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
         <div class="flex items-center gap-2">
             <div class="w-6 h-6 rounded bg-indigo-500 flex items-center justify-center text-xs text-white font-bold">L</div>
-            <span class="text-sm text-zinc-400">© 2023 Lumos Server.</span>
+            <span class="text-sm text-zinc-400">© 2026 Lumos Server.</span>
         </div>
 
         <div class="flex items-center gap-6">
@@ -404,45 +405,6 @@
                 });
             }, 2000);
         });
-    }
-
-    function switchPage(pageId) {
-        // Hide all pages
-        const pages = document.querySelectorAll('.page-content');
-        pages.forEach(page => {
-            page.classList.add('hidden');
-            page.classList.remove('block');
-        });
-
-        // Show selected page
-        const selectedPage = document.getElementById('page-' + pageId);
-        if(selectedPage) {
-            selectedPage.classList.remove('hidden');
-            selectedPage.classList.add('block');
-
-            // Reset animation
-            selectedPage.style.animation = 'none';
-            selectedPage.offsetHeight; /* trigger reflow */
-            selectedPage.style.animation = null;
-        }
-
-        // Update Nav Styles
-        const buttons = document.querySelectorAll('.nav-btn');
-        buttons.forEach(btn => {
-            // Reset to default
-            btn.classList.remove('bg-white/5', 'text-white');
-            btn.classList.add('text-zinc-400');
-        });
-
-        // Set active nav
-        const activeNav = document.getElementById('nav-' + pageId);
-        if(activeNav) {
-            activeNav.classList.remove('text-zinc-400');
-            activeNav.classList.add('bg-white/5', 'text-white');
-        }
-
-        // Scroll to top
-        window.scrollTo(0, 0);
     }
 
     // Initialize Home Nav State

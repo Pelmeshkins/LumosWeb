@@ -9,6 +9,7 @@ import java.security.Principal;
 @RestController
 @RequestMapping("/secured")
 public class MainController {
+
    @GetMapping("/user")
     public String userAcess(Principal principal) {
        if(principal == null) {
@@ -16,4 +17,9 @@ public class MainController {
        }
        return principal.getName();
    }
+
+    @GetMapping("/rules")
+    public String getRulesPage() {
+        return "rules";
+    }
 }
