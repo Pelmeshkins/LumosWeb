@@ -17,4 +17,14 @@ public class PageController {
         return "shop";
     }
 
+    @GetMapping("/signup")
+    public String getSignupPage() {
+        return "signup";
+    }
+
+    @GetMapping("/signin")
+    public String getSigninPage() {
+        return "signin";
+    }
+
 }

@@ -52,7 +52,7 @@
 <nav class="fixed top-0 w-full z-50 border-b border-white/5 bg-zinc-950/80 backdrop-blur-xl supports-[backdrop-filter]:bg-zinc-950/50">
     <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
         <!-- Logo -->
-        <button onclick="switchPage('home')" class="text-xl tracking-tighter text-white font-medium flex items-center gap-2 group">
+        <button onclick="window.location.href='/'" class="text-xl tracking-tighter text-white font-medium flex items-center gap-2 group">
                 <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-indigo-500 to-violet-600 flex items-center justify-center text-white/90 shadow-[0_0_15px_rgba(99,102,241,0.3)] group-hover:shadow-[0_0_25px_rgba(99,102,241,0.5)] transition-all duration-300">
                     L
                 </span>
@@ -61,24 +61,26 @@
 
         <!-- Desktop Links -->
         <div class="hidden md:flex items-center gap-1 text-sm font-medium">
-            <a href="/" id="nav-home" class="nav-btn px-4 py-2 rounded-full text-white bg-white/5 hover:bg-white/10 transition-all duration-200 inline-block">Главная</a>
-            <a href="/shop" id="nav-shop" class="nav-btn px-4 py-2 rounded-full text-white bg-white/5 hover:bg-white/10 transition-all duration-200 inline-block">Магазин</a>
-            <a href="/rules" id="nav-rules" class="nav-btn px-4 py-2 rounded-full text-white bg-white/5 hover:bg-white/10 transition-all duration-200 inline-block">Правила</a>
+            <a href="/" id="nav-home" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200 inline-block">Главная</a>
+            <a href="/shop" id="nav-shop" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200 inline-block">Магазин</a>
+            <a href="/rules" id="nav-rules" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200 inline-block">Правила</a>
         </div>
 
-        <!-- CTA -->
+        <!-- CTA / User Profile -->
         <div class="flex items-center gap-4">
-            <a href="#" class="hidden sm:flex items-center gap-2 text-xs font-medium text-zinc-300 border border-white/10 bg-white/5 hover:bg-white/10 px-3 py-1.5 rounded-md transition-all hover:text-white">
-                <iconify-icon icon="solar:user-circle-linear" width="16"></iconify-icon>
-                Войти
+            <!-- User Profile (Visible when logged in) -->
+            <a href="/cabinet" class="hidden sm:flex items-center gap-3 pl-1.5 pr-4 py-1.5 rounded-full border border-white/10 bg-white/5 hover:bg-white/10 transition-all group">
+                <img src="https://mc-heads.net/avatar/Steve" alt="Steve" class="w-6 h-6 rounded shadow-sm group-hover:scale-105 transition-transform">
+                <span class="text-xs font-medium text-zinc-300 group-hover:text-white transition-colors">Steve</span>
             </a>
-            <button class="md:hidden text-white">
+
+            <!-- Mobile Menu Toggle -->
+            <button class="md:hidden text-white hover:text-indigo-400 transition-colors">
                 <iconify-icon icon="solar:hamburger-menu-linear" width="24"></iconify-icon>
             </button>
         </div>
     </div>
 </nav>
-
 
     <!-- PAGE: RULES -->
     <div id="page-rules" class="page-content page-enter">

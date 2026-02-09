@@ -58,6 +58,8 @@ public class SecurityConfigurator {
                                 "/",
                                 "/rules",
                                 "/shop",
+                                "/signup",
+                                "/signin",
                                 "/index.html",
                                 "/static/**",
                                 "/css/**",
