@@ -60,6 +60,9 @@ public class SecurityConfigurator {
                                 "/shop",
                                 "/signup",
                                 "/signin",
+                                "/cabinet",
+                                "/test",
+                                "/api/**",
                                 "/index.html",
                                 "/static/**",
                                 "/css/**",
@@ -67,7 +70,11 @@ public class SecurityConfigurator {
                                 "/images/**",
                                 "/error"
                         ).permitAll()
+                        .requestMatchers("/admin/**").hasRole("ADMIN")
+                        .requestMatchers("/moderator/**").hasAnyRole("MODERATOR", "ADMIN")
+                        .requestMatchers( "/secured/user").hasAnyRole("USER", "MODERATOR", "ADMIN")
                         .requestMatchers("/secured/user").fullyAuthenticated()
+                        .requestMatchers("/api/skin/**").authenticated()
                 )
                 .addFilterBefore(tokenFilter, UsernamePasswordAuthenticationFilter.class);
         return http.build();

@@ -17,7 +17,16 @@ public class User {
     private String username;
     private String password;
     private String email;
+    @Enumerated(EnumType.STRING)
+    private Role role = Role.ROLE_USER;
+    public enum Role {
+        ROLE_USER,
+        ROLE_MODERATOR,
+        ROLE_ADMIN
+    }
 
+    @OneToOne(mappedBy = "user", cascade = CascadeType.ALL, orphanRemoval = true)
+    private Skin skin;
 
 
 }

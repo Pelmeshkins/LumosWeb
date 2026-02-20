@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<button id="buttn1">Кнопка</button>
+<div id="result"></div>
+
+</body>
+
+<script>
+    document.getElementById('buttn1').addEventListener('click', function() {
+        fetch('http://localhost&:8080/api/test', {
+            method: 'GET',
+        })
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('result').innerText = data;
+                console.log('Ответ от сервера:', data);
+            })
+            .catch(error => {
+                console.error('Ошибка:', error);
+            });
+    });
+</script>
+</html>
