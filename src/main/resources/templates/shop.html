@@ -64,6 +64,7 @@
             <a href="/" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Главная</a>
             <a href="/shop" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Магазин</a>
             <a href="/rules" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Правила</a>
+            <a href="/forum" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Форум</a>
         </div>
 
         <!-- User Profile / Login -->
@@ -89,90 +90,91 @@
 </nav>
 
 
-<!-- PAGE: STORE -->
+<!-- STORE -->
 <div id="page-store" class="page-content page-enter">
     <div class="flex-grow pt-24 relative z-10">
-    <div class="max-w-6xl mx-auto px-6 py-12">
-        <div class="text-center mb-16">
-            <h2 class="text-4xl font-medium text-white tracking-tight mb-4">Магазин привилегий</h2>
-            <p class="text-zinc-400 max-w-lg mx-auto">Поддержите проект и получите уникальные возможности. Весь донат идет на оплату оборудования и разработку.</p>
+        <div class="max-w-6xl mx-auto px-6 py-12">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-medium text-white tracking-tight mb-4">Магазин привилегий</h2>
+                <p class="text-zinc-400 max-w-lg mx-auto">Поддержите проект и получите уникальные возможности. Весь донат идет на оплату оборудования и разработку.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <div class="flex flex-col p-8 rounded-2xl border border-white/5 bg-zinc-900/30 hover:bg-zinc-900/50 transition-colors backdrop-blur-sm">
+                    <div class="text-lg font-medium text-white mb-2">VIP</div>
+                    <div class="text-3xl font-medium text-white tracking-tight mb-6">150₽ <span class="text-sm text-zinc-500 font-normal">/ мес</span></div>
+                    <ul class="space-y-4 mb-8 flex-grow">
+                        <li class="flex items-center gap-3 text-sm text-zinc-300">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
+                            Префикс в чате
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-zinc-300">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
+                            Набор ресурсов (VIP)
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-zinc-300">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
+                            2 точки дома
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-zinc-300">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
+                            Полёт
+                        </li>
+                    </ul>
+                    <button class="w-full py-2.5 text-center text-sm font-medium text-zinc-900 bg-white rounded-lg hover:bg-zinc-200 transition-colors mt-auto">Купить</button>
+                </div>
+
+                <div class="relative flex flex-col p-8 rounded-2xl border border-indigo-500/30 bg-zinc-900/80 shadow-[0_0_40px_-10px_rgba(79,70,229,0.15)] backdrop-blur-md">
+                    <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-indigo-500 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Популярное</div>
+                    <div class="text-lg font-medium text-indigo-300 mb-2">Premium</div>
+                    <div class="text-3xl font-medium text-white tracking-tight mb-6">450₽ <span class="text-sm text-zinc-500 font-normal">/ мес</span></div>
+                    <ul class="space-y-4 mb-8 flex-grow">
+                        <li class="flex items-center gap-3 text-sm text-zinc-200">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>
+                            Все плюсы прошлых привилегий
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-zinc-200">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>
+                            Набор ресурсов (Premium)
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-zinc-200">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>
+                            Сохранение брони при смерти
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-zinc-200">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>
+                            Набор полезных команд
+                        </li>
+                    </ul>
+                    <button class="w-full py-2.5 text-center text-sm font-medium text-zinc-900 bg-white rounded-lg hover:bg-zinc-200 transition-colors mt-auto">Купить</button>
+                </div>
+
+                <div class="flex flex-col p-8 rounded-2xl border border-white/5 bg-zinc-900/30 hover:bg-zinc-900/50 transition-colors backdrop-blur-sm">
+                    <div class="text-lg font-medium text-white mb-2">Deluxe</div>
+                    <div class="text-3xl font-medium text-white tracking-tight mb-6">990₽ <span class="text-sm text-zinc-500 font-normal">/ мес</span></div>
+                    <ul class="space-y-4 mb-8 flex-grow">
+                        <li class="flex items-center gap-3 text-sm text-zinc-200">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>
+                            Все плюсы прошлых привилегий
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-zinc-200">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>
+                            Набор ресурсов (Deluxe)
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-zinc-200">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>
+                            Сохранение инвентаря и опыта
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-zinc-200">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>
+                            Цветной ник на выбор
+                        </li>
+                    </ul>
+                    <button class="w-full py-2.5 text-center text-sm font-medium text-zinc-900 bg-white rounded-lg hover:bg-zinc-200 transition-colors mt-auto">Купить</button>
+                </div>
+            </div>
         </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
-
-            <!-- Tier 1 -->
-            <div class="p-8 rounded-2xl border border-white/5 bg-zinc-900/30 hover:bg-zinc-900/50 transition-colors backdrop-blur-sm">
-                <div class="text-lg font-medium text-white mb-2">Новичок</div>
-                <div class="text-3xl font-medium text-white tracking-tight mb-6">150₽ <span class="text-sm text-zinc-500 font-normal">/ мес</span></div>
-                <ul class="space-y-4 mb-8">
-                    <li class="flex items-center gap-3 text-sm text-zinc-300">
-                        <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
-                        Префикс [I] в чате
-                    </li>
-                    <li class="flex items-center gap-3 text-sm text-zinc-300">
-                        <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
-                        Кит набор ресурсов
-                    </li>
-                    <li class="flex items-center gap-3 text-sm text-zinc-300">
-                        <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
-                        2 точки дома
-                    </li>
-                </ul>
-                <button class="w-full py-2.5 text-center text-sm font-medium text-white border border-white/10 rounded-lg hover:bg-white/5 transition-colors">Выбрать</button>
-            </div>
-
-            <!-- Tier 2 (Highlighted) -->
-            <div class="relative p-8 rounded-2xl border border-indigo-500/30 bg-zinc-900/80 shadow-[0_0_40px_-10px_rgba(79,70,229,0.15)] backdrop-blur-md">
-                <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-indigo-500 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Популярное</div>
-                <div class="text-lg font-medium text-indigo-300 mb-2">Магистр</div>
-                <div class="text-3xl font-medium text-white tracking-tight mb-6">450₽ <span class="text-sm text-zinc-500 font-normal">/ мес</span></div>
-                <ul class="space-y-4 mb-8">
-                    <li class="flex items-center gap-3 text-sm text-zinc-200">
-                        <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>
-                        Все возможности Новичка
-                    </li>
-                    <li class="flex items-center gap-3 text-sm text-zinc-200">
-                        <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>
-                        Полет (Fly) в своем регионе
-                    </li>
-                    <li class="flex items-center gap-3 text-sm text-zinc-200">
-                        <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>
-                        Сохранение инвентаря
-                    </li>
-                    <li class="flex items-center gap-3 text-sm text-zinc-200">
-                        <iconify-icon icon="solar:check-circle-linear" class="text-indigo-400 shrink-0"></iconify-icon>
-                        5 точек дома
-                    </li>
-                </ul>
-                <button class="w-full py-2.5 text-center text-sm font-medium text-zinc-900 bg-white rounded-lg hover:bg-zinc-200 transition-colors">Купить</button>
-            </div>
-
-            <!-- Tier 3 -->
-            <div class="p-8 rounded-2xl border border-white/5 bg-zinc-900/30 hover:bg-zinc-900/50 transition-colors backdrop-blur-sm">
-                <div class="text-lg font-medium text-white mb-2">Создатель</div>
-                <div class="text-3xl font-medium text-white tracking-tight mb-6">990₽ <span class="text-sm text-zinc-500 font-normal">/ мес</span></div>
-                <ul class="space-y-4 mb-8">
-                    <li class="flex items-center gap-3 text-sm text-zinc-300">
-                        <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
-                        Все возможности Магистра
-                    </li>
-                    <li class="flex items-center gap-3 text-sm text-zinc-300">
-                        <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
-                        Личный варп
-                    </li>
-                    <li class="flex items-center gap-3 text-sm text-zinc-300">
-                        <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
-                        Цветной ник и чат
-                    </li>
-                    <li class="flex items-center gap-3 text-sm text-zinc-300">
-                        <iconify-icon icon="solar:check-circle-linear" class="text-white shrink-0"></iconify-icon>
-                        Приоритетный вход
-                    </li>
-                </ul>
-                <button class="w-full py-2.5 text-center text-sm font-medium text-white border border-white/10 rounded-lg hover:bg-white/5 transition-colors">Выбрать</button>
-            </div>
-        </div>
-    </div>
     </div>
 </div>
 
@@ -242,7 +244,7 @@
         });
 
         try {
-            const response = await fetch('http://localhost:8080/auth/me', {
+            const response = await fetch('/auth/me', {
                 method: 'GET',
                 credentials: 'include'
             });
@@ -250,7 +252,7 @@
             if (!response.ok) throw new Error();
 
             const data = await response.json();
-            const username = data.username;
+            const username = data.sub;
 
             if (username) {
                 userProfile.classList.remove('hidden');
@@ -273,12 +275,20 @@
                 };
 
                 skinImg.onerror = function() {
-                    ctx.fillStyle = '#8B7355';
-                    ctx.fillRect(0, 0, 64, 64);
-                    headerAvatar.src = canvas.toDataURL();
+                    const defaultSkin = new Image();
+                    defaultSkin.crossOrigin = 'anonymous';
+
+                    defaultSkin.onload = function() {
+                        ctx.imageSmoothingEnabled = false;
+                        ctx.drawImage(defaultSkin, 8, 8, 8, 8, 0, 0, 64, 64);
+                        ctx.drawImage(defaultSkin, 40, 8, 8, 8, 0, 0, 64, 64);
+                        headerAvatar.src = canvas.toDataURL();
+                    };
+
+                    defaultSkin.src = '/images/default_steve.png';
                 };
 
-                skinImg.src = `http://localhost:8080/api/skin/${username}`;
+                skinImg.src = `/api/skin/${username}`;
             } else {
                 loginButton.classList.remove('hidden');
                 loginButton.classList.add('flex');

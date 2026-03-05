@@ -63,6 +63,7 @@
             <a href="/" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Главная</a>
             <a href="/shop" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Магазин</a>
             <a href="/rules" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Правила</a>
+            <a href="/forum" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Форум</a>
         </div>
 
         <!-- User Profile / Login -->
@@ -100,16 +101,16 @@
                           <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
                           <span class="relative inline-flex rounded-full h-2 w-2 bg-indigo-500"></span>
                         </span>
-                    Вайп прошел успешно! Новый сезон открыт.
+                    Вайп прошел успешно! Сервер открыт.
                 </div>
 
                 <h1 class="text-5xl md:text-7xl font-medium text-white tracking-tight leading-[1.1] mb-6">
-                    Слияние магии <br>
-                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-400 to-indigo-400">и технологий</span>
+                    От игроков  <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-400 to-indigo-400">для игроков</span>
                 </h1>
 
                 <p class="text-lg text-zinc-400 max-w-xl mx-auto mb-10 leading-relaxed font-light">
-                    Lumos — это уникальная сборка Minecraft, где индустриальные машины работают на мане, а заклинания программируются на компьютерах.
+                    Lumos — это уникальная сборка Minecraft, каждый элемент которой связан между собой, а самописные механики наполнят вашу игру интересом.
                 </p>
 
                 <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -121,24 +122,19 @@
                     <div class="relative w-full sm:w-auto">
                         <button onclick="copyIp()" class="w-full sm:w-auto flex items-center justify-center gap-3 px-6 py-3 rounded-lg border border-white/10 bg-white/5 hover:bg-white/10 text-white font-medium transition-all duration-200 active:scale-95 group backdrop-blur-sm">
                             <iconify-icon icon="solar:copy-linear" width="20" class="text-zinc-400 group-hover:text-white transition-colors"></iconify-icon>
-                            <span class="ip-text">play.lumos.mc</span>
+                            <span class="ip-text">play.lumos.ru</span>
                         </button>
                     </div>
                 </div>
 
                 <!-- Stats -->
-                <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-8 border-t border-white/5 pt-8">
+                <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8 border-t border-white/5 pt-8">
                     <div>
-<!--                        прикрутить мониторинг онлайна-->
                         <div id = "online" class="text-2xl text-white font-medium tracking-tight">...</div>
                         <div class="text-xs text-zinc-500 uppercase tracking-widest mt-1">Онлайн</div>
                     </div>
                     <div>
-                        <div class="text-2xl text-white font-medium tracking-tight">20 TPS</div>
-                        <div class="text-xs text-zinc-500 uppercase tracking-widest mt-1">Стабильность</div>
-                    </div>
-                    <div>
-                        <div class="text-2xl text-white font-medium tracking-tight">120+</div>
+                        <div class="text-2xl text-white font-medium tracking-tight">150+</div>
                         <div class="text-xs text-zinc-500 uppercase tracking-widest mt-1">Модов</div>
                     </div>
                     <div>
@@ -154,11 +150,11 @@
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <div class="group p-6 rounded-2xl bg-zinc-900/40 border border-white/5 hover:border-indigo-500/30 transition-all duration-300 hover:bg-zinc-900/60 backdrop-blur-sm">
                     <div class="w-12 h-12 rounded-lg bg-indigo-500/10 flex items-center justify-center text-indigo-400 mb-4 group-hover:text-indigo-300 group-hover:scale-110 transition-all duration-300">
-                        <iconify-icon icon="solar:cpu-bolt-linear" width="24" stroke-width="1.5"></iconify-icon>
+                        <iconify-icon icon="solar:code-bold" width="24" stroke-width="1.5"></iconify-icon>
                     </div>
-                    <h3 class="text-lg text-white font-medium mb-2">Steampunk-техника</h3>
+                    <h3 class="text-lg text-white font-medium mb-2">Уникальный контент</h3>
                     <p class="text-sm text-zinc-400 leading-relaxed">
-                        Стройте сложные заводы с Mekanism и Create. Автоматизируйте добычу ресурсов и создавайте ядерные реакторы.
+                        Сюжет, самописные механики, боссы, магия и вооружение.
                     </p>
                 </div>
                 <div class="group p-6 rounded-2xl bg-zinc-900/40 border border-white/5 hover:border-purple-500/30 transition-all duration-300 hover:bg-zinc-900/60 backdrop-blur-sm">
@@ -167,7 +163,7 @@
                     </div>
                     <h3 class="text-lg text-white font-medium mb-2">Глубокая Магия</h3>
                     <p class="text-sm text-zinc-400 leading-relaxed">
-                        Изучайте древние знания с Thaumcraft и Ars Nouveau. Создавайте собственные заклинания и призывайте существ.
+                        Погрузитесь в глубокий мир связанных между собой магических модов.
                     </p>
                 </div>
                 <div class="group p-6 rounded-2xl bg-zinc-900/40 border border-white/5 hover:border-emerald-500/30 transition-all duration-300 hover:bg-zinc-900/60 backdrop-blur-sm">
@@ -176,7 +172,7 @@
                     </div>
                     <h3 class="text-lg text-white font-medium mb-2">Защита и безопасность</h3>
                     <p class="text-sm text-zinc-400 leading-relaxed">
-                        Самописная система защиты от читеров и взломщиков
+                        Самописная система защиты от злоумышленников и читеров.
                     </p>
                 </div>
             </div>
@@ -188,12 +184,7 @@
                 <span class="text-xs font-medium tracking-widest text-zinc-500 uppercase">Основной состав сборки</span>
             </div>
             <div class="flex justify-center flex-wrap gap-3 max-w-4xl mx-auto px-4">
-                <span class="px-4 py-2 rounded-lg border border-white/5 bg-zinc-900/40 text-zinc-300 text-sm hover:border-indigo-500/50 hover:text-white transition-colors cursor-default backdrop-blur-sm">Create</span>
-                <span class="px-4 py-2 rounded-lg border border-white/5 bg-zinc-900/40 text-zinc-300 text-sm hover:border-indigo-500/50 hover:text-white transition-colors cursor-default backdrop-blur-sm">Applied Energistics 2</span>
-                <span class="px-4 py-2 rounded-lg border border-white/5 bg-zinc-900/40 text-zinc-300 text-sm hover:border-indigo-500/50 hover:text-white transition-colors cursor-default backdrop-blur-sm">Thaumcraft</span>
-                <span class="px-4 py-2 rounded-lg border border-white/5 bg-zinc-900/40 text-zinc-300 text-sm hover:border-indigo-500/50 hover:text-white transition-colors cursor-default backdrop-blur-sm">Botania</span>
-                <span class="px-4 py-2 rounded-lg border border-white/5 bg-zinc-900/40 text-zinc-300 text-sm hover:border-indigo-500/50 hover:text-white transition-colors cursor-default backdrop-blur-sm">Mekanism</span>
-                <span class="px-4 py-2 rounded-lg border border-white/5 bg-zinc-900/40 text-zinc-300 text-sm hover:border-indigo-500/50 hover:text-white transition-colors cursor-default backdrop-blur-sm">Twilight Forest</span>
+                <div id="mods-container" class="flex justify-center flex-wrap gap-3 max-w-4xl mx-auto px-4"></div>
             </div>
         </section>
     </div>
@@ -252,7 +243,7 @@
             homeNav.classList.remove('text-zinc-400');
             homeNav.classList.add('bg-white/5', 'text-white');
         }
-        fetch('http://localhost:8080/api/checkOnline', {
+        fetch('/api/checkOnline', {
             method: 'GET',
         })
             .then(response => response.text())
@@ -283,7 +274,7 @@
         });
 
         try {
-            const response = await fetch('http://localhost:8080/auth/me', {
+            const response = await fetch('/auth/me', {
                 method: 'GET',
                 credentials: 'include'
             });
@@ -291,7 +282,7 @@
             if (!response.ok) throw new Error();
 
             const data = await response.json();
-            const username = data.username;
+            const username = data.sub;
 
             if (username) {
                 userProfile.classList.remove('hidden');
@@ -314,12 +305,20 @@
                 };
 
                 skinImg.onerror = function() {
-                    ctx.fillStyle = '#8B7355';
-                    ctx.fillRect(0, 0, 64, 64);
-                    headerAvatar.src = canvas.toDataURL();
+                    const defaultSkin = new Image();
+                    defaultSkin.crossOrigin = 'anonymous';
+
+                    defaultSkin.onload = function() {
+                        ctx.imageSmoothingEnabled = false;
+                        ctx.drawImage(defaultSkin, 8, 8, 8, 8, 0, 0, 64, 64);
+                        ctx.drawImage(defaultSkin, 40, 8, 8, 8, 0, 0, 64, 64);
+                        headerAvatar.src = canvas.toDataURL();
+                    };
+
+                    defaultSkin.src = '/images/default_steve.png';
                 };
 
-                skinImg.src = `http://localhost:8080/api/skin/${username}`;
+                skinImg.src = `/api/skin/${username}`;
             } else {
                 loginButton.classList.remove('hidden');
                 loginButton.classList.add('flex');
@@ -330,6 +329,25 @@
             loginButton.classList.add('flex');
         }
     });
+// pase mod list
+    async function loadMods() {
+        const container = document.getElementById('mods-container');
+
+        try {
+            const response = await fetch('/data/mods.json');
+            const mods = await response.json();
+            container.innerHTML = mods.map(mod => `
+            <span class="px-4 py-2 rounded-lg border border-white/5 bg-zinc-900/40 text-zinc-300 text-sm">
+                ${mod}
+            </span>
+        `).join('');
+
+        } catch (error) {
+            console.error('Ошибка загрузки модов:', error);
+        }
+    }
+
+    document.addEventListener('DOMContentLoaded', loadMods);
 </script>
 
 </body></html>

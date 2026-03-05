@@ -1,12 +1,15 @@
-package com.pelmeshkin.webAuth;
+package com.pelmeshkin.webAuth.controller;
 
-import org.apache.logging.log4j.LogManager;
-import org.springframework.http.HttpEntity;
+import com.pelmeshkin.webAuth.Schedule;
+import com.pelmeshkin.webAuth.User;
+import com.pelmeshkin.webAuth.UserRepository;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import org.springframework.web.client.RestTemplate;
 
 import java.security.Principal;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
@@ -18,23 +21,13 @@ public class ApiController {
 
     private final Schedule schedule;
 
+    @Autowired
+    private UserRepository userRepository;
+
     public ApiController(Schedule schedule) {
         this.schedule = schedule;
     }
 
-
-    @GetMapping("/test")
-    public ResponseEntity<?> test() {
-        RestTemplate restTemplate = new RestTemplate();
-        try {
-            Map<String, Object> data = restTemplate.postForObject(MOD_URL+"api/playerList", "{}", Map.class);
-            List<String> playerList = (List<String>) data.get("playerList");
-
-            return ResponseEntity.ok(data);
-        } catch (Exception e) {
-            return ResponseEntity.internalServerError().body("Error: " + e.getMessage());
-        }
-    }
 
     @GetMapping("/checkOnline")
     public ResponseEntity<?> checkOnline() {
@@ -53,6 +46,22 @@ public class ApiController {
         if (data == null || data.isEmpty()) {return ResponseEntity.ok(0);}
         List<String> playerList = (List<String>) data.get("playerList");
         return ResponseEntity.ok(playerList.contains(name));
+    }
+
+
+    @PostMapping("/forum/sync-user")
+    public ResponseEntity<?> syncUser(Principal principal) {
+        if (principal == null) {
+            return ResponseEntity.status(HttpStatus.UNAUTHORIZED).build();
+        }
+
+        User user = userRepository.findDistinctByUsername(principal.getName()).orElseThrow();
+
+        Map<String, Object> userData = new HashMap<>();
+        userData.put("username", user.getUsername());
+        userData.put("email", user.getEmail());
+
+        return ResponseEntity.ok(userData);
     }
 }
 

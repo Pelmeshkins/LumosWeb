@@ -84,6 +84,7 @@
             <a href="/" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Главная</a>
             <a href="/shop" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Магазин</a>
             <a href="/rules" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Правила</a>
+            <a href="/forum" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Форум</a>
         </div>
 
         <!-- User Profile / Login -->
@@ -192,8 +193,7 @@
                         <div class="relative z-10">
                             <div class="text-xs text-zinc-500 mb-1 font-medium">Привилегия</div>
                             <div class="text-2xl font-semibold text-white tracking-tight flex items-center gap-2">
-                                Магистр
-                                <iconify-icon icon="solar:verified-check-bold" class="text-purple-500 text-lg"></iconify-icon>
+                                Игрок
                             </div>
                         </div>
                     </div>
@@ -378,7 +378,7 @@
         const username = /*[[${name}]]*/ 'guest';
 
         try {
-            const authCheck = await fetch('http://localhost:8080/auth/me', {
+            const authCheck = await fetch('/auth/me', {
                 method: 'GET',
                 credentials: 'include'
             });
@@ -398,7 +398,7 @@
         const headerUsername = document.getElementById('headerUsername');
 
         try {
-            const response = await fetch('http://localhost:8080/auth/me', {
+            const response = await fetch('/auth/me', {
                 method: 'GET',
                 credentials: 'include'
             });
@@ -406,7 +406,7 @@
             if (!response.ok) throw new Error();
 
             const data = await response.json();
-            const usernameFromToken = data.username;
+            const usernameFromToken = data.sub;
 
             if (usernameFromToken) {
                 userProfile.classList.remove('hidden');
@@ -438,11 +438,10 @@
                         ctx.drawImage(defaultSkin, 40, 8, 8, 8, 0, 0, 64, 64);
                         headerAvatar.src = canvas.toDataURL();
                     };
-
-                    defaultSkin.src = 'https://mc-heads.net/skin/Stevee';
+                    defaultSkin.src  = '/images/default_steve.png';
                 };
 
-                skinImg.src = `http://localhost:8080/api/skin/${usernameFromToken}`;
+                skinImg.src = `/api/skin/${usernameFromToken}`;
             }
         } catch (e) {
             console.error('Auth error:', e);
@@ -460,14 +459,14 @@
         skinViewer.camera.rotation.y = 0.5;
         skinViewer.camera.position.z = 60;
 
-        skinViewer.loadSkin(`http://localhost:8080/api/skin/${username}`)
+        skinViewer.loadSkin(`/api/skin/${username}`)
             .catch(error => {
-                console.log('Загружаем дефолтный скин');
-                skinViewer.loadSkin("https://mc-heads.net/skin/Stevee");
+                console.log('Загрузка дефолтного скина');
+                skinViewer.loadSkin("/images/default_steve.png");
             });
 
         try {
-            const response = await fetch(`http://localhost:8080/api/check/${username}`, {
+            const response = await fetch(`/api/check/${username}`, {
                 credentials: 'include'
             });
 
@@ -519,7 +518,7 @@
                 uploadButton.disabled = true;
                 uploadButton.innerText = 'Загрузка...';
 
-                const response = await fetch('http://localhost:8080/api/skin/upload', {
+                const response = await fetch('/api/skin/upload', {
                     method: 'POST',
                     credentials: 'include',
                     body: formData
@@ -545,7 +544,7 @@
         const downloadButton = document.querySelector('button:has([icon="solar:download-minimalistic-linear"])');
         downloadButton.addEventListener('click', async function() {
             try {
-                const response = await fetch('http://localhost:8080/api/skin/download', {
+                const response = await fetch('/api/skin/download', {
                     credentials: 'include'
                 });
 

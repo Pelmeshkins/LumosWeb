@@ -12,7 +12,7 @@
 
 <script>
     document.getElementById('buttn1').addEventListener('click', function() {
-        fetch('http://localhost&:8080/api/test', {
+        fetch('/api/test', {
             method: 'GET',
         })
             .then(response => response.text())

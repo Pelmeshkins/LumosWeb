@@ -31,36 +31,28 @@ public class SkinService {
 
     @Transactional
     public Skin uploadSkin(String username, MultipartFile file, String skinType) throws IOException {
-        // Валидация
         validateSkinFile(file);
 
-        // Находим пользователя (используем ваш метод)
         User user = userRepository.findDistinctByUsername(username)
                 .orElseThrow(() -> new RuntimeException("User not found"));
 
-        // Создаём директорию для скинов
         Path skinDir = Paths.get(skinStoragePath);
         Files.createDirectories(skinDir);
-
-        // Проверяем, есть ли уже скин
         Optional<Skin> existingSkin = skinRepository.findByUser(user);
 
         Skin skin;
         String fileName;
 
         if (existingSkin.isPresent()) {
-            // Удаляем старый файл
             skin = existingSkin.get();
             Path oldFile = skinDir.resolve(skin.getFileName());
             Files.deleteIfExists(oldFile);
 
-            // Генерируем новое имя
             fileName = UUID.randomUUID().toString() + ".png";
             skin.setFileName(fileName);
             skin.setSkinType(skinType);
             skin.setUploadedAt(LocalDateTime.now());
         } else {
-            // Создаём новый скин
             fileName = UUID.randomUUID().toString() + ".png";
             skin = new Skin();
             skin.setUser(user);
@@ -69,7 +61,6 @@ public class SkinService {
             skin.setUploadedAt(LocalDateTime.now());
         }
 
-        // Сохраняем файл
         Path filePath = skinDir.resolve(fileName);
         Files.copy(file.getInputStream(), filePath, StandardCopyOption.REPLACE_EXISTING);
 

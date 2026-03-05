@@ -1,4 +1,4 @@
-package com.pelmeshkin.webAuth;
+package com.pelmeshkin.webAuth.controller;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;

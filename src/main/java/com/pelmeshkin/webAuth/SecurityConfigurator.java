@@ -1,5 +1,6 @@
 package com.pelmeshkin.webAuth;
 
+import org.springframework.boot.autoconfigure.security.servlet.PathRequest;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.http.HttpStatus;
@@ -14,6 +15,7 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.authentication.HttpStatusEntryPoint;
 import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
+import org.springframework.web.client.RestTemplate;
 import org.springframework.web.cors.CorsConfiguration;
 
 @Configuration
@@ -30,6 +32,11 @@ public class SecurityConfigurator {
     @Bean
     public AuthenticationManager authenticationManager(AuthenticationConfiguration authenticationConfiguration) throws Exception {
         return authenticationConfiguration.getAuthenticationManager();
+    }
+
+    @Bean
+    public RestTemplate restTemplate() {
+        return new RestTemplate();
     }
 
 //    @Bean
@@ -62,19 +69,22 @@ public class SecurityConfigurator {
                                 "/signin",
                                 "/cabinet",
                                 "/test",
+                                "/forum/**",
                                 "/api/**",
                                 "/index.html",
                                 "/static/**",
                                 "/css/**",
                                 "/js/**",
                                 "/images/**",
-                                "/error"
-                        ).permitAll()
+                                "/error",
+                                "/data/**"
+                                ).permitAll()
                         .requestMatchers("/admin/**").hasRole("ADMIN")
                         .requestMatchers("/moderator/**").hasAnyRole("MODERATOR", "ADMIN")
                         .requestMatchers( "/secured/user").hasAnyRole("USER", "MODERATOR", "ADMIN")
                         .requestMatchers("/secured/user").fullyAuthenticated()
                         .requestMatchers("/api/skin/**").authenticated()
+                        .requestMatchers(PathRequest.toStaticResources().atCommonLocations()).permitAll()
                 )
                 .addFilterBefore(tokenFilter, UsernamePasswordAuthenticationFilter.class);
         return http.build();

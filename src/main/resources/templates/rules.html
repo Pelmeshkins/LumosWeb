@@ -65,6 +65,7 @@
             <a href="/" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Главная</a>
             <a href="/shop" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Магазин</a>
             <a href="/rules" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Правила</a>
+            <a href="/forum" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Форум</a>
         </div>
 
         <!-- User Profile / Login -->
@@ -99,77 +100,133 @@
             </div>
 
             <div class="space-y-6">
-                <!-- Rule Section 1 -->
-                <div class="rounded-2xl bg-zinc-900/40 border border-white/5 p-8 backdrop-blur-sm">
-                    <div class="flex items-center gap-4 mb-6">
-                        <div class="w-10 h-10 rounded-full bg-blue-500/10 flex items-center justify-center text-blue-400">
-                            <iconify-icon icon="solar:chat-square-linear" width="20"></iconify-icon>
-                        </div>
-                        <h3 class="text-xl text-white font-medium tracking-tight">1. Общение и чат</h3>
-                    </div>
-                    <div class="space-y-4 pl-4 border-l border-white/5">
-                        <div class="flex gap-4">
-                            <span class="text-blue-400 font-mono text-sm">1.1</span>
-                            <p class="text-sm text-zinc-400 leading-relaxed">Запрещены оскорбления, разжигание ненависти и токсичное поведение в любом виде.</p>
-                        </div>
-                        <div class="flex gap-4">
-                            <span class="text-blue-400 font-mono text-sm">1.2</span>
-                            <p class="text-sm text-zinc-400 leading-relaxed">Спам, флуд и реклама сторонних ресурсов строго запрещены.</p>
-                        </div>
-                        <div class="flex gap-4">
-                            <span class="text-blue-400 font-mono text-sm">1.3</span>
-                            <p class="text-sm text-zinc-400 leading-relaxed">Уважайте администрацию и других игроков. Конструктивная критика приветствуется, хамство — нет.</p>
-                        </div>
-                    </div>
-                </div>
 
-                <!-- Rule Section 2 -->
-                <div class="rounded-2xl bg-zinc-900/40 border border-white/5 p-8 backdrop-blur-sm">
-                    <div class="flex items-center gap-4 mb-6">
-                        <div class="w-10 h-10 rounded-full bg-red-500/10 flex items-center justify-center text-red-400">
-                            <iconify-icon icon="solar:gamepad-linear" width="20"></iconify-icon>
+<!--                SECTION 1-->
+                <div class="space-y-8">
+                    <div class="rounded-2xl bg-zinc-900/40 border border-white/5 p-8 backdrop-blur-sm">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-10 h-10 rounded-full bg-blue-500/10 flex items-center justify-center text-blue-400">
+                                <iconify-icon icon="solar:info-circle-linear" width="20"></iconify-icon>
+                            </div>
+                            <h3 class="text-xl text-white font-medium tracking-tight">1. Основные положения</h3>
                         </div>
-                        <h3 class="text-xl text-white font-medium tracking-tight">2. Игровой процесс</h3>
+                        <div class="space-y-4 pl-4 border-l border-white/5">
+                            <div class="flex gap-4">
+                                <span class="text-blue-400 font-mono text-sm">1.1</span>
+                                <p class="text-sm text-zinc-400 leading-relaxed">Регистрация на сервере означает полное согласие с правилами. Незнание правил не освобождает от ответственности.</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <span class="text-blue-400 font-mono text-sm">1.2</span>
+                                <p class="text-sm text-zinc-400 leading-relaxed">Администрация не несет ответственности за ресурсы, утраченные в результате багов, откатов, краж или игровых ситуаций.</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <span class="text-blue-400 font-mono text-sm">1.3</span>
+                                <p class="text-sm text-zinc-400 leading-relaxed">Все пожертвования (Donate) являются добровольными и не подлежат возврату. Будьте внимательны при покупках.</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <span class="text-blue-400 font-mono text-sm">1.4</span>
+                                <p class="text-sm text-zinc-400 leading-relaxed">Персонал имеет право принимать решения в ситуациях, не описанных в правилах, а также изменять тяжесть наказания, основываясь на здравом смысле.</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <span class="text-blue-400 font-mono text-sm">1.5</span>
+                                <p class="text-sm text-zinc-400 leading-relaxed">Все игроки, независимо от статуса и привилегий, равны перед правилами и несут одинаковую ответственность за нарушения.</p>
+                            </div>
+                        </div>
                     </div>
-                    <div class="space-y-4 pl-4 border-l border-white/5">
-                        <div class="flex gap-4">
-                            <span class="text-red-400 font-mono text-sm">2.1</span>
-                            <p class="text-sm text-zinc-400 leading-relaxed">Использование читов, X-Ray и скриптов для автоматизации (кроме разрешенных модов) запрещено. Бан навсегда.</p>
-                        </div>
-                        <div class="flex gap-4">
-                            <span class="text-red-400 font-mono text-sm">2.2</span>
-                            <p class="text-sm text-zinc-400 leading-relaxed">Запрещено гриферство незаприваченных территорий, если это нарушает эстетику мира (порча ландшафта лавой/водой).</p>
-                        </div>
-                        <div class="flex gap-4">
-                            <span class="text-red-400 font-mono text-sm">2.3</span>
-                            <p class="text-sm text-zinc-400 leading-relaxed">Запрещено создание лаг-машин или механизмов, намеренно нагружающих сервер.</p>
-                        </div>
-                    </div>
-                </div>
 
-                <!-- Rule Section 3 -->
-                <div class="rounded-2xl bg-zinc-900/40 border border-white/5 p-8 backdrop-blur-sm">
-                    <div class="flex items-center gap-4 mb-6">
-                        <div class="w-10 h-10 rounded-full bg-emerald-500/10 flex items-center justify-center text-emerald-400">
-                            <iconify-icon icon="solar:shield-keyhole-linear" width="20"></iconify-icon>
+                    <div class="rounded-2xl bg-zinc-900/40 border border-white/5 p-8 backdrop-blur-sm">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-10 h-10 rounded-full bg-indigo-500/10 flex items-center justify-center text-indigo-400">
+                                <iconify-icon icon="solar:chat-square-linear" width="20"></iconify-icon>
+                            </div>
+                            <h3 class="text-xl text-white font-medium tracking-tight">2. Общение и чат</h3>
                         </div>
-                        <h3 class="text-xl text-white font-medium tracking-tight">3. Экономика и торговля</h3>
+                        <div class="space-y-4 pl-4 border-l border-white/5">
+                            <div class="flex gap-4">
+                                <span class="text-indigo-400 font-mono text-sm">2.1</span>
+                                <p class="text-sm text-zinc-400 leading-relaxed">Запрещен мат (включая завуалированный), оскорбления игроков, разжигание конфликтов и токсичное поведение.</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <span class="text-indigo-400 font-mono text-sm">2.2</span>
+                                <p class="text-sm text-zinc-400 leading-relaxed">Запрещен спам, флуд, чрезмерный капс и организация массовых акций в чате. Реклама сторонних ресурсов запрещена.</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <span class="text-indigo-400 font-mono text-sm">2.3</span>
+                                <p class="text-sm text-zinc-400 leading-relaxed">Запрещено упоминание родственников в оскорбительной форме, а также разжигание нацизма, расизма и политических розней.</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <span class="text-indigo-400 font-mono text-sm">2.4</span>
+                                <p class="text-sm text-zinc-400 leading-relaxed">Запрещено выдавать себя за персонал, дезинформировать игроков по техническим аспектам или провоцировать администрацию.</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <span class="text-indigo-400 font-mono text-sm">2.5</span>
+                                <p class="text-sm text-zinc-400 leading-relaxed">Глобальный чат предназначен для общения на русском языке. Запрещено попрошайничество в любом виде.</p>
+                            </div>
+                        </div>
                     </div>
-                    <div class="space-y-4 pl-4 border-l border-white/5">
-                        <div class="flex gap-4">
-                            <span class="text-emerald-400 font-mono text-sm">3.1</span>
-                            <p class="text-sm text-zinc-400 leading-relaxed">Обман при торговле с другими игроками запрещен. Все сделки должны быть честными.</p>
+
+                    <div class="rounded-2xl bg-zinc-900/40 border border-white/5 p-8 backdrop-blur-sm">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-10 h-10 rounded-full bg-red-500/10 flex items-center justify-center text-red-400">
+                                <iconify-icon icon="solar:gamepad-linear" width="20"></iconify-icon>
+                            </div>
+                            <h3 class="text-xl text-white font-medium tracking-tight">3. Игровой процесс</h3>
                         </div>
-                        <div class="flex gap-4">
-                            <span class="text-emerald-400 font-mono text-sm">3.2</span>
-                            <p class="text-sm text-zinc-400 leading-relaxed">Запрещена продажа игровых ресурсов за реальные деньги между игроками.</p>
+                        <div class="space-y-4 pl-4 border-l border-white/5">
+                            <div class="flex gap-4">
+                                <span class="text-red-400 font-mono text-sm">3.1</span>
+                                <p class="text-sm text-zinc-400 leading-relaxed">Использование читов, стороннего ПО, автоматизации (автокликеры) и эксплуатация багов/дюпов запрещены.</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <span class="text-red-400 font-mono text-sm">3.2</span>
+                                <p class="text-sm text-zinc-400 leading-relaxed">Запрещено создание лаг-машин и механизмов, намеренно нагружающих сервер. Сложные схемы должны соответствовать лимитам проекта.</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <span class="text-red-400 font-mono text-sm">3.3</span>
+                                <p class="text-sm text-zinc-400 leading-relaxed">Запрещено гриферство в любой форме: обман при обмене, кража в регионах, порча ландшафта и заманивание игроков в ловушки.</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <span class="text-red-400 font-mono text-sm">3.4</span>
+                                <p class="text-sm text-zinc-400 leading-relaxed">Запрещено приватить территорию впритык к чужим регионам (минимальное расстояние — 30 блоков) и блокировать доступ к ним.</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <span class="text-red-400 font-mono text-sm">3.5</span>
+                                <p class="text-sm text-zinc-400 leading-relaxed">Запрещено намеренное убийство на точках дома (/home) сразу после телепортации или возрождения владельца.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="rounded-2xl bg-zinc-900/40 border border-white/5 p-8 backdrop-blur-sm">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-10 h-10 rounded-full bg-emerald-500/10 flex items-center justify-center text-emerald-400">
+                                <iconify-icon icon="solar:shield-keyhole-linear" width="20"></iconify-icon>
+                            </div>
+                            <h3 class="text-xl text-white font-medium tracking-tight">4. Аккаунты и экономика</h3>
+                        </div>
+                        <div class="space-y-4 pl-4 border-l border-white/5">
+                            <div class="flex gap-4">
+                                <span class="text-emerald-400 font-mono text-sm">4.1</span>
+                                <p class="text-sm text-zinc-400 leading-relaxed">Никнейм, скин и плащ не должны содержать мат, оскорбления, эротический подтекст или пропаганду запрещенных идеологий.</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <span class="text-emerald-400 font-mono text-sm">4.2</span>
+                                <p class="text-sm text-zinc-400 leading-relaxed">Запрещено использование мультиаккаунтов для обхода наказаний или получения дополнительных игровых наград (квесты, бонусы).</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <span class="text-emerald-400 font-mono text-sm">4.3</span>
+                                <p class="text-sm text-zinc-400 leading-relaxed">Запрещена любая продажа игровых ценностей, ресурсов или аккаунтов за реальные деньги. Любые шутки на эту тему приравниваются к нарушению.</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <span class="text-emerald-400 font-mono text-sm">4.4</span>
+                                <p class="text-sm text-zinc-400 leading-relaxed">Запрещено дестабилизировать экономику: проводить раздачи ценных ресурсов и устанавливать цены значительно ниже рыночных.</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <span class="text-emerald-400 font-mono text-sm">4.5</span>
+                                <p class="text-sm text-zinc-400 leading-relaxed">Запрещены любые попытки взлома чужих аккаунтов или разглашение персональных данных игроков и персонала.</p>
+                            </div>
                         </div>
                     </div>
                 </div>
-            </div>
-        </div>
-        </div>
-    </div>
 
 <!-- Footer -->
 <footer class="border-t border-white/5 bg-zinc-950 py-8 relative z-10 mt-auto">
@@ -238,7 +295,7 @@
         });
 
         try {
-            const response = await fetch('http://localhost:8080/auth/me', {
+            const response = await fetch('/auth/me', {
                 method: 'GET',
                 credentials: 'include'
             });
@@ -246,7 +303,7 @@
             if (!response.ok) throw new Error();
 
             const data = await response.json();
-            const username = data.username;
+            const username = data.sub;
 
             if (username) {
                 userProfile.classList.remove('hidden');
@@ -269,12 +326,22 @@
                 };
 
                 skinImg.onerror = function() {
-                    ctx.fillStyle = '#8B7355';
-                    ctx.fillRect(0, 0, 64, 64);
-                    headerAvatar.src = canvas.toDataURL();
-                };
+                    skinImg.onerror = function () {
+                        const defaultSkin = new Image();
+                        defaultSkin.crossOrigin = 'anonymous';
 
-                skinImg.src = `http://localhost:8080/api/skin/${username}`;
+                        defaultSkin.onload = function () {
+                            ctx.imageSmoothingEnabled = false;
+                            ctx.drawImage(defaultSkin, 8, 8, 8, 8, 0, 0, 64, 64);
+                            ctx.drawImage(defaultSkin, 40, 8, 8, 8, 0, 0, 64, 64);
+                            headerAvatar.src = canvas.toDataURL();
+                        };
+
+                        defaultSkin.src = '/images/default_steve.png';
+                    };
+                }
+
+                skinImg.src = `/api/skin/${username}`;
             } else {
                 loginButton.classList.remove('hidden');
                 loginButton.classList.add('flex');

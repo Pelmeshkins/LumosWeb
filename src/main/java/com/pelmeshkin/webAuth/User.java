@@ -3,6 +3,8 @@ package com.pelmeshkin.webAuth;
 import jakarta.persistence.*;
 import lombok.Data;
 
+import java.time.LocalDateTime;
+
 @Entity
 @Table(name="users")
 @Data
@@ -24,6 +26,12 @@ public class User {
         ROLE_MODERATOR,
         ROLE_ADMIN
     }
+
+    private boolean blocked = false;
+    private int balance = 0;
+
+    @Column(name = "created_at")
+    private LocalDateTime createdAt = LocalDateTime.now();
 
     @OneToOne(mappedBy = "user", cascade = CascadeType.ALL, orphanRemoval = true)
     private Skin skin;

@@ -1,5 +1,7 @@
-package com.pelmeshkin.webAuth;
+package com.pelmeshkin.webAuth.controller;
 
+import com.pelmeshkin.webAuth.Skin;
+import com.pelmeshkin.webAuth.SkinService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;

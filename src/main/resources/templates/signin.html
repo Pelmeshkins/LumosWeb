@@ -61,6 +61,7 @@
             <a href="/" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Главная</a>
             <a href="/shop" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Магазин</a>
             <a href="/rules" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Правила</a>
+            <a href="/forum" class="nav-btn px-4 py-2 rounded-full text-zinc-400 hover:text-white hover:bg-white/5 transition-all duration-200">Форум</a>
         </div>
 
         <!-- User Profile / Login -->
@@ -158,7 +159,7 @@
             submitBtn.disabled = true;
 
             // Example endpoint
-            const response = await fetch('http://localhost:8080/auth/signin', {
+            const response = await fetch('/auth/signin', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
@@ -208,7 +209,7 @@
         });
 
         try {
-            const response = await fetch('http://localhost:8080/auth/me', {
+            const response = await fetch('/auth/me', {
                 method: 'GET',
                 credentials: 'include'
             });
@@ -216,7 +217,7 @@
             if (!response.ok) throw new Error();
 
             const data = await response.json();
-            const username = data.username;
+            const username = data.sub;
 
             if (username) {
                 userProfile.classList.remove('hidden');
@@ -239,12 +240,20 @@
                 };
 
                 skinImg.onerror = function() {
-                    ctx.fillStyle = '#8B7355';
-                    ctx.fillRect(0, 0, 64, 64);
-                    headerAvatar.src = canvas.toDataURL();
+                    const defaultSkin = new Image();
+                    defaultSkin.crossOrigin = 'anonymous';
+
+                    defaultSkin.onload = function() {
+                        ctx.imageSmoothingEnabled = false;
+                        ctx.drawImage(defaultSkin, 8, 8, 8, 8, 0, 0, 64, 64);
+                        ctx.drawImage(defaultSkin, 40, 8, 8, 8, 0, 0, 64, 64);
+                        headerAvatar.src = canvas.toDataURL();
+                    };
+
+                    defaultSkin.src = '/images/default_steve.png';
                 };
 
-                skinImg.src = `http://localhost:8080/api/skin/${username}`;
+                skinImg.src = `/api/skin/${username}`;
             } else {
                 loginButton.classList.remove('hidden');
                 loginButton.classList.add('flex');
